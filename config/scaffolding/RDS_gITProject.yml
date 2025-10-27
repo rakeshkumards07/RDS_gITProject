@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: RDS_gITProject
+  gitServerName: RDS_Github
+  gitUrl: https://github.com/rakeshkumards07
+  gitUsername: rakeshkumards07
+  gitBranch: main
